@@ -1,9 +1,10 @@
 # Prompting Claude Code in Unreal Engine with CLEAR
 
-The prompts and the spec file from my video on prompting with CLEAR, where "make a scary room" turns into an abandoned hospital room in Unreal Engine 5.9.
+The prompts, the spec file and Claude's plan from my video on prompting with CLEAR, where "make a scary room" turns into an abandoned hospital room in Unreal Engine 5.9.
 
 - **[PROMPTS.md](PROMPTS.md)**: the prompts I send in the video, in order and ready to copy.
 - **[SPEC.md](SPEC.md)**: the filled-in spec Claude reads before it starts, including the two hallway lines I add partway through.
+- **[PLAN.md](PLAN.md)**: the plan Claude wrote for the hospital room before it built anything.
 
 ## Start here
 
